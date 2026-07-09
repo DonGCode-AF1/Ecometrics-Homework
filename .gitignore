@@ -1,0 +1,84 @@
+# R & RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.Rbuildignore
+.Renviron
+.Rprofile
+.rsconnect
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+*.egg
+.venv/
+venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Stata
+*.dta
+*.log
+*.smcl
+*.ster
+
+# MATLAB
+*.m~
+*.mat
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files (large)
+*.csv
+*.xlsx
+*.xls
+*.sas7bdat
+*.sav
+*.RData
+*.rda
+*.rds
+
+# Exception: keep small example data
+!example_data/*.csv
+
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.eps
+*.tex
+
+# Exception: keep figures in reports
+!reports/figures/*.pdf
+!reports/figures/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Cache
+.cache/
