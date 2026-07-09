@@ -52,6 +52,11 @@ pip-delete-this-directory.txt
 # Exception: keep small example data
 !example_data/*.csv
 
+# Exception: keep MC results and task outputs
+!task*/output/tables/*.csv
+!task*/output/*.csv
+!task*/*.csv
+
 # Output files
 *.pdf
 *.png
@@ -61,9 +66,11 @@ pip-delete-this-directory.txt
 *.eps
 *.tex
 
-# Exception: keep figures in reports
-!reports/figures/*.pdf
-!reports/figures/*.png
+# Exception: keep figures and tables in task outputs
+!task*/output/figures/*.png
+!task*/output/figures/*.pdf
+!task*/*.png
+!task*/*.pdf
 
 # OS files
 .DS_Store
@@ -82,3 +89,10 @@ desktop.ini
 
 # Cache
 .cache/
+
+# Large generated data (too big for GitHub)
+task3_monte_carlo/output/mc_data_*.csv.gz
+task3_monte_carlo/output/mc_truth_*.csv
+
+# LWZ replication data (download separately from openICPSR)
+task4_replication/data/original/
